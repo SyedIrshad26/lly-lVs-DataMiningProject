@@ -1,0 +1,631 @@
+ID,Name,route_id,scheduled_departure,scheduled_arrival,actual_arrival_delay_min,weather_condition,traffic_congestion_index,weekday,Peak_Hour,delayed
+1,Passenger_1,R105,08:00,7pm,34,rain,High,Monday,Y,OnTime
+2,Passenger_2,R102,09:00,10:30,47,Snow,Low,Saturday,No,Delayed
+3,,R104,6pm,,41,Storm,High,monday,N,0
+4,Passenger_4,R104,08:00,08:45,13,,Low,Monday,Yes,0
+5,Passenger_5,R105,17:00,18:00,10,Rainy,,monday,Y,Delayed
+6,Passenger_6,R102,8am,,15,Rain,Medium,Wednesday,Yes,1
+7,Passenger_7,R101,08:00,19:00,-7,Clear,Medium,monday,Yes,No
+8,Passenger_8,R102,6pm,7pm,66,,high,Thursday,no,OnTime
+9,,R103,17:00,18:30,57,Rainy,Very High,Wednesday,yes,0
+10,Passenger_10,R103,08:00,18:00,61,rain,high,Friday,,1
+11,Passenger_11,R101,18:00,09:00,33,,,Sunday,no,OnTime
+12,Passenger_12,R105,17:00,10:30,81,,high,Wednesday,Y,0
+13,Passenger_13,,6pm,08:45,52,Fog,Medium,monday,N,1
+,Passenger_14,R105,,18:00,70,Storm,low,Wednesday,N,
+15,Passenger_15,R101,,11:00,65,Rain,low,monday,,Yes
+16,Passenger_16,R104,,08:45,21,Snow,Low,Thursday,No,
+17,Passenger_17,R103,17:00,10:30,6,Rain,Very High,Monday,Yes,OnTime
+18,Passenger_18,R104,18:00,7pm,28,stormy,Medium,Friday,No,Yes
+19,Passenger_19,R105,17:30,08:45,-6,Unknown,high,,Yes,
+20,Passenger_20,R105,07:45,19:00,-7,Rainy,High,Friday,,
+21,Passenger_21,R999,09:00,,80,Clear,High,Sunday,N,Delayed
+22,Passenger_22,R101,8am,18:30,68,Unknown,Low,Saturday,N,0
+23,Passenger_23,R101,,08:45,42,Rain,Very High,Monday,N,OnTime
+24,Passenger_24,R999,07:45,18:00,9,,Medium,Thursday,Y,Delayed
+25,Passenger_25,R101,8am,18:00,14,Rain,High,Wednesday,Yes,Delayed
+26,Passenger_26,R104,17:30,10:30,,stormy,Very High,monday,Y,OnTime
+27,Passenger_27,R999,8am,11:00,66,,Low,Thursday,,Yes
+28,Passenger_28,R101,6pm,19:00,40,Storm,High,,yes,Yes
+29,Passenger_29,R103,8am,,7,,Medium,Saturday,N,OnTime
+30,Passenger_30,R101,17:30,11:00,60,stormy,Medium,Thursday,Yes,OnTime
+31,Passenger_31,R102,,18:00,-1,Fog,Very High,Wednesday,Yes,Yes
+32,Passenger_32,R105,17:00,7pm,17,stormy,high,Saturday,,Delayed
+33,Passenger_33,R102,,09:00,3,Rain,high,Tuesday,Y,
+34,Passenger_34,R104,17:00,11:00,28,Snow,Medium,Wednesday,Y,Yes
+35,Passenger_35,R104,,7pm,69,clear,Very High,Sunday,yes,Yes
+36,Passenger_36,R101,18:00,18:00,69,,High,,yes,
+37,Passenger_37,R104,17:30,18:00,3,Snow,Low,Sunday,N,No
+38,Passenger_38,R101,8am,08:45,58,clear,High,Sunday,N,No
+39,Passenger_39,R102,,09:00,33,Clear,,Friday,no,
+40,Passenger_40,R101,08:00,,20,Rainy,Medium,Tuesday,,1
+41,Passenger_41,R101,09:00,19:00,71,Storm,Medium,Tuesday,Yes,Yes
+42,Passenger_42,R999,18:00,18:30,-5,Storm,Low,Tuesday,,1
+43,Passenger_43,R105,6pm,11:00,2,Fog,Very High,Sunday,no,
+44,Passenger_44,R105,09:00,,30,Clear,Very High,Tuesday,yes,1
+45,Passenger_45,R105,09:00,11:00,75,Snow,Very High,Friday,,Delayed
+46,,R103,08:00,18:00,30,,low,Tuesday,Yes,OnTime
+47,Passenger_47,R102,07:45,,63,stormy,low,Wednesday,Y,OnTime
+48,Passenger_48,R104,17:30,18:00,20,Unknown,Very High,Wednesday,yes,
+49,Passenger_49,R101,07:45,09:00,48,stormy,high,Monday,Yes,1
+50,Passenger_50,R999,17:00,09:00,-7,,,,no,Yes
+51,Passenger_51,R105,17:00,18:30,49,Storm,High,,,Yes
+52,Passenger_52,R101,6pm,09:00,26,,high,Thursday,Yes,
+53,Passenger_53,R999,07:45,19:00,10,stormy,low,Thursday,,
+54,Passenger_54,R105,6pm,18:30,27,Snow,High,Friday,no,0
+55,Passenger_55,R104,09:00,11:00,21,Storm,Very High,monday,yes,
+56,Passenger_56,R102,,08:45,84,Fog,Medium,monday,yes,Yes
+57,Passenger_57,R104,6pm,19:00,2,Clear,high,,Y,Delayed
+58,Passenger_58,R104,6pm,18:00,-6,stormy,low,Monday,yes,Delayed
+59,Passenger_59,R104,,,81,Unknown,High,Thursday,N,
+60,Passenger_60,R102,18:00,10:30,-6,stormy,Medium,Tuesday,Y,1
+61,Passenger_61,R104,18:00,11:00,49,Fog,High,,Y,OnTime
+62,Passenger_62,R104,6pm,19:00,10,Snow,,Tuesday,Yes,0
+,Passenger_63,R105,08:00,,34,Rain,High,monday,yes,1
+64,Passenger_64,R104,08:00,09:00,-6,stormy,Low,Monday,,1
+65,Passenger_65,,17:00,11:00,41,Fog,high,,,No
+66,Passenger_66,,6pm,10:30,1,,High,Thursday,Yes,
+,Passenger_67,R102,08:00,7pm,33,Snow,Very High,,no,
+68,,R999,17:30,18:30,-2,Rain,High,Saturday,N,1
+69,Passenger_69,,6pm,11:00,-7,Unknown,Low,Tuesday,No,1
+70,Passenger_70,R999,,19:00,20,,low,Monday,yes,Delayed
+71,Passenger_71,R102,17:30,11:00,28,,Low,monday,,Delayed
+72,,R103,07:45,08:45,61,Unknown,low,monday,,1
+73,Passenger_73,R104,,,83,Storm,Medium,,,OnTime
+74,Passenger_74,R103,08:00,10:30,45,Rainy,Medium,,N,Delayed
+75,Passenger_75,R103,07:45,19:00,71,Storm,Very High,Saturday,Y,
+76,Passenger_76,R999,18:00,09:00,26,,high,,,Yes
+77,Passenger_77,R104,09:00,10:30,72,Clear,,Thursday,N,Yes
+78,Passenger_78,R104,07:45,18:30,-1,Fog,Low,Friday,Yes,No
+79,Passenger_79,R103,,19:00,72,Rainy,low,monday,Y,0
+80,Passenger_80,R101,08:00,09:00,-10,stormy,High,Tuesday,no,Delayed
+81,Passenger_81,R105,07:45,,21,clear,high,Friday,,No
+82,Passenger_82,R999,18:00,08:45,53,,Low,Tuesday,N,
+83,Passenger_83,R104,07:45,19:00,31,rain,,Saturday,yes,Yes
+84,Passenger_84,R102,08:00,10:30,4,Snow,High,Saturday,yes,0
+85,,R102,8am,09:00,42,rain,Very High,,yes,Yes
+86,Passenger_86,R105,6pm,,59,Fog,Low,,,OnTime
+87,Passenger_87,R104,6pm,,2,Unknown,Very High,Wednesday,No,Delayed
+88,Passenger_88,R105,6pm,18:30,53,,Very High,,Y,OnTime
+89,Passenger_89,R105,17:30,7pm,64,Fog,high,Saturday,no,Yes
+90,Passenger_90,R999,18:00,18:30,18,Fog,high,Thursday,N,1
+91,Passenger_91,R105,17:00,11:00,22,stormy,Low,Tuesday,Y,Yes
+92,Passenger_92,R104,,,59,Rainy,high,Friday,no,No
+93,Passenger_93,R104,,11:00,26,Snow,Low,Saturday,yes,
+94,Passenger_94,R101,17:30,19:00,82,Rainy,Low,Tuesday,Y,Delayed
+95,Passenger_95,R105,6pm,09:00,8,Clear,Very High,Thursday,yes,1
+,,R104,07:45,10:30,-7,Clear,Medium,Tuesday,no,1
+97,Passenger_97,R101,6pm,09:00,70,rain,low,Wednesday,no,Yes
+98,Passenger_98,R103,17:30,10:30,11,clear,Medium,monday,no,Yes
+99,Passenger_99,R103,18:00,18:00,31,rain,Low,Wednesday,yes,Yes
+100,Passenger_100,R104,08:00,10:30,82,Snow,Medium,Friday,Y,
+101,Passenger_101,R999,17:30,08:45,79,Snow,,Wednesday,Y,OnTime
+102,Passenger_102,,09:00,11:00,57,stormy,Low,Wednesday,Y,OnTime
+103,Passenger_103,R104,18:00,,75,,High,Thursday,yes,0
+,Passenger_104,R999,07:45,19:00,-4,,Medium,Thursday,N,OnTime
+105,Passenger_105,R105,17:00,19:00,51,Storm,High,Saturday,no,Delayed
+106,Passenger_106,R105,18:00,7pm,73,Clear,Medium,monday,yes,No
+107,Passenger_107,R999,,7pm,47,Clear,Low,Tuesday,yes,No
+108,Passenger_108,R101,09:00,10:30,-8,rain,low,Sunday,Yes,0
+109,Passenger_109,R999,,7pm,-10,Rainy,,monday,Yes,0
+110,Passenger_110,R999,8am,7pm,,Clear,Very High,Thursday,No,No
+111,Passenger_111,R105,09:00,,81,Snow,,monday,,Yes
+112,Passenger_112,R104,17:30,18:30,6,clear,high,,No,Delayed
+113,Passenger_113,R102,,,71,clear,,Saturday,Yes,0
+114,Passenger_114,R103,07:45,11:00,,Clear,Very High,,,Delayed
+115,Passenger_115,R999,08:00,19:00,-4,Snow,High,Monday,,No
+116,Passenger_116,R105,,11:00,-2,Snow,Medium,monday,no,Delayed
+117,Passenger_117,,,,21,Rainy,High,Sunday,No,
+118,Passenger_118,R102,8am,7pm,55,Rain,low,Tuesday,no,
+119,Passenger_119,R102,09:00,18:00,65,Rain,,monday,,Yes
+120,Passenger_120,R999,8am,09:00,9,Rain,Medium,Sunday,,OnTime
+121,Passenger_121,R103,17:30,08:45,23,Storm,high,Tuesday,,
+122,Passenger_122,R101,17:00,7pm,10,Fog,low,Monday,Y,OnTime
+123,Passenger_123,R105,8am,18:00,77,Rainy,Low,Monday,,No
+124,Passenger_124,R103,17:30,7pm,69,clear,low,Wednesday,yes,Yes
+125,Passenger_125,,8am,,19,,Medium,Tuesday,Yes,1
+126,Passenger_126,R101,07:45,09:00,48,Rainy,Very High,,N,No
+127,Passenger_127,R103,17:00,10:30,57,stormy,,Saturday,No,Delayed
+128,Passenger_128,R104,17:30,08:45,36,Clear,Medium,,yes,
+129,Passenger_129,R103,17:00,18:30,35,Snow,high,Wednesday,N,OnTime
+130,Passenger_130,R105,,7pm,38,Clear,High,,no,Yes
+131,Passenger_131,R102,8am,18:00,19,Snow,low,Monday,Yes,Yes
+132,Passenger_132,R999,17:00,08:45,36,Storm,Low,,N,OnTime
+133,Passenger_133,R103,08:00,,46,Fog,low,Wednesday,N,0
+134,Passenger_134,R102,08:00,18:00,14,Storm,,Friday,N,0
+135,Passenger_135,R999,07:45,10:30,63,Rainy,high,Monday,,
+136,Passenger_136,,8am,19:00,31,Storm,High,monday,Yes,1
+137,Passenger_137,R105,6pm,08:45,46,Clear,High,Thursday,Y,
+138,Passenger_138,R102,09:00,11:00,75,Storm,low,,,1
+139,Passenger_139,R101,17:30,,49,Fog,,Saturday,no,0
+140,Passenger_140,,17:00,09:00,0,rain,low,Wednesday,Yes,
+141,Passenger_141,R999,09:00,18:30,44,Fog,Very High,monday,no,
+142,Passenger_142,R102,8am,11:00,65,Rain,High,Thursday,yes,OnTime
+143,Passenger_143,R999,6pm,09:00,39,Rainy,high,Wednesday,N,
+144,Passenger_144,R105,,18:30,0,Snow,Very High,Friday,,1
+145,Passenger_145,R104,08:00,7pm,21,clear,low,Monday,no,0
+146,Passenger_146,R105,,09:00,-8,Unknown,,Monday,No,Delayed
+147,Passenger_147,R102,8am,10:30,-6,Storm,high,Wednesday,no,
+148,Passenger_148,R104,17:00,18:30,67,stormy,Medium,,No,1
+149,Passenger_149,R101,08:00,08:45,36,rain,,Friday,no,
+150,Passenger_150,R102,08:00,08:45,42,stormy,Medium,monday,N,Yes
+151,Passenger_151,R999,6pm,18:00,78,Unknown,Low,Monday,No,0
+152,,R999,18:00,19:00,15,Fog,,Friday,,1
+153,Passenger_153,R104,18:00,10:30,49,Unknown,Very High,Wednesday,N,OnTime
+154,Passenger_154,R105,17:30,,-4,Storm,,Thursday,no,No
+155,Passenger_155,R101,17:30,11:00,49,clear,Low,Monday,Yes,Yes
+,Passenger_156,R104,08:00,10:30,23,stormy,,Sunday,Yes,No
+157,Passenger_157,R102,07:45,18:30,9,Snow,High,Sunday,Yes,
+158,Passenger_158,R105,08:00,11:00,19,Unknown,Low,Wednesday,N,0
+159,Passenger_159,R105,17:30,10:30,71,Snow,Very High,Thursday,N,
+160,Passenger_160,R999,18:00,18:00,30,Storm,High,monday,N,Delayed
+161,Passenger_161,R105,07:45,10:30,-9,,Low,Saturday,Yes,
+162,Passenger_162,R999,08:00,09:00,2,Snow,,Thursday,Y,Yes
+163,Passenger_163,R103,,19:00,8,rain,high,Monday,Y,
+164,Passenger_164,R102,08:00,10:30,6,rain,Very High,Monday,N,No
+165,Passenger_165,R104,6pm,11:00,51,Fog,Low,,No,1
+166,Passenger_166,R104,08:00,09:00,50,Snow,,Tuesday,No,No
+167,Passenger_167,R103,07:45,,0,Unknown,Very High,Monday,N,
+168,Passenger_168,R105,6pm,11:00,55,stormy,Low,Tuesday,,Yes
+169,Passenger_169,R101,18:00,11:00,18,clear,Low,Friday,,
+170,Passenger_170,R999,8am,08:45,8,clear,,Tuesday,N,
+171,Passenger_171,R104,08:00,08:45,38,clear,High,Sunday,Yes,OnTime
+172,Passenger_172,,17:30,08:45,57,rain,low,Sunday,yes,Yes
+173,Passenger_173,R101,17:00,18:00,13,rain,Low,Tuesday,,OnTime
+174,Passenger_174,R999,8am,08:45,31,stormy,,Wednesday,N,Yes
+175,Passenger_175,R102,,08:45,34,Rainy,,Thursday,N,0
+176,Passenger_176,R999,8am,09:00,38,Rain,Low,monday,Yes,No
+177,Passenger_177,R101,17:30,10:30,15,Storm,Medium,Monday,yes,No
+178,Passenger_178,R105,17:30,10:30,14,Fog,low,Wednesday,N,No
+179,Passenger_179,R104,6pm,08:45,38,rain,Very High,monday,,No
+180,Passenger_180,R999,08:00,,58,Rainy,Medium,Tuesday,No,No
+181,Passenger_181,R102,09:00,18:30,55,,,Wednesday,no,0
+182,Passenger_182,R103,09:00,19:00,-3,Storm,low,Wednesday,,
+183,Passenger_183,R101,08:00,,9,Snow,,Saturday,Yes,Delayed
+184,Passenger_184,R103,07:45,09:00,17,,high,Friday,N,Delayed
+185,Passenger_185,R101,09:00,08:45,44,rain,Very High,Saturday,N,Yes
+186,Passenger_186,R103,6pm,11:00,47,Rain,Low,monday,no,No
+187,Passenger_187,R102,8am,09:00,-1,,Low,Wednesday,N,OnTime
+188,Passenger_188,R102,08:00,18:30,17,Storm,Medium,Wednesday,Y,Yes
+189,Passenger_189,R999,6pm,18:30,73,Snow,,Thursday,No,Yes
+190,Passenger_190,R999,8am,,-2,,High,Thursday,No,
+191,Passenger_191,R104,07:45,19:00,3,Unknown,high,Sunday,N,
+192,Passenger_192,R102,17:00,18:00,52,Rain,Very High,,Yes,
+193,Passenger_193,R101,,09:00,70,Clear,high,monday,No,Yes
+194,Passenger_194,R101,09:00,09:00,42,Storm,Medium,Thursday,No,0
+195,Passenger_195,R102,08:00,09:00,43,Clear,high,Thursday,Y,Delayed
+196,Passenger_196,R102,17:00,08:45,4,Snow,,Tuesday,,Yes
+197,Passenger_197,R102,18:00,18:00,42,Rain,high,Thursday,Yes,Delayed
+198,Passenger_198,R999,17:30,19:00,-1,Rainy,high,Wednesday,,
+199,Passenger_199,R104,08:00,08:45,4,Storm,High,,yes,No
+200,Passenger_200,R103,8am,18:30,45,rain,low,Saturday,,0
+201,,R101,08:00,19:00,81,clear,High,Monday,No,Delayed
+202,Passenger_202,R999,,11:00,17,Fog,Medium,Thursday,no,1
+203,Passenger_203,R103,17:30,08:45,8,rain,Low,Tuesday,no,0
+204,Passenger_204,R103,6pm,09:00,51,,Very High,,Y,1
+205,Passenger_205,R105,8am,08:45,39,rain,Very High,monday,Yes,Yes
+206,Passenger_206,R103,,7pm,27,,high,Wednesday,No,Delayed
+207,Passenger_207,R104,09:00,08:45,77,Snow,high,Thursday,No,OnTime
+208,Passenger_208,R105,17:00,18:00,76,Snow,high,Thursday,,OnTime
+209,Passenger_209,R101,,7pm,22,Clear,,Tuesday,yes,Delayed
+210,Passenger_210,R102,8am,08:45,-3,,,Sunday,,OnTime
+211,Passenger_211,R105,6pm,19:00,,clear,High,Wednesday,No,No
+212,Passenger_212,,07:45,19:00,19,rain,low,Friday,Y,OnTime
+213,Passenger_213,R105,,18:00,37,Clear,Medium,Monday,No,1
+214,Passenger_214,R104,17:00,11:00,64,Fog,Low,monday,yes,1
+215,,R103,8am,7pm,14,Storm,Low,Friday,N,OnTime
+216,Passenger_216,R105,08:00,18:30,46,Rainy,,Wednesday,No,
+217,Passenger_217,R102,6pm,7pm,29,Snow,low,Thursday,,OnTime
+218,Passenger_218,R101,08:00,,30,Rain,Low,Friday,Y,No
+219,Passenger_219,R103,6pm,09:00,9,Unknown,High,Wednesday,N,No
+220,Passenger_220,R105,08:00,18:30,1,rain,low,,No,1
+221,Passenger_221,R101,18:00,,54,Clear,Very High,Saturday,N,OnTime
+222,Passenger_222,R101,08:00,18:30,84,Snow,Medium,,Y,Yes
+223,Passenger_223,R105,09:00,18:30,84,Storm,Very High,Monday,No,
+224,Passenger_224,R102,08:00,,65,Rainy,Very High,Friday,No,Yes
+225,Passenger_225,R101,,7pm,84,Rainy,low,Thursday,yes,
+226,Passenger_226,R103,17:00,7pm,79,Rainy,low,Saturday,N,1
+227,Passenger_227,R101,17:30,19:00,22,stormy,Low,Sunday,,1
+228,Passenger_228,R104,17:00,08:45,73,Fog,Very High,Saturday,yes,No
+229,Passenger_229,R999,17:30,10:30,42,rain,Low,Wednesday,no,Delayed
+230,Passenger_230,R999,08:00,18:30,51,,Low,Thursday,yes,Yes
+231,Passenger_231,R101,8am,10:30,52,Storm,High,,Y,Yes
+232,Passenger_232,R102,17:00,10:30,-4,Clear,low,Wednesday,,Yes
+233,Passenger_233,R104,09:00,11:00,73,clear,,Thursday,no,1
+234,Passenger_234,R103,09:00,08:45,39,Clear,Low,Sunday,Y,No
+235,Passenger_235,R101,8am,19:00,16,Clear,Very High,Friday,no,
+236,Passenger_236,,6pm,19:00,20,clear,,Sunday,no,Delayed
+237,Passenger_237,R105,17:00,09:00,-10,,High,Friday,,0
+238,Passenger_238,R999,17:30,18:30,69,,high,,Y,OnTime
+239,Passenger_239,R105,6pm,7pm,0,Fog,,Monday,,OnTime
+240,Passenger_240,R104,08:00,18:30,11,,Medium,Sunday,no,OnTime
+241,Passenger_241,R999,8am,19:00,58,Unknown,low,Friday,N,1
+242,Passenger_242,R102,6pm,11:00,-9,clear,Very High,Sunday,,OnTime
+243,Passenger_243,R999,6pm,7pm,36,Unknown,Very High,Saturday,yes,Delayed
+244,Passenger_244,R103,,,0,Unknown,,,No,OnTime
+245,Passenger_245,R105,18:00,09:00,72,Rainy,Low,Thursday,Y,
+246,Passenger_246,R101,08:00,18:30,41,clear,high,Saturday,yes,Yes
+247,Passenger_247,R105,08:00,10:30,48,rain,low,,,Delayed
+248,Passenger_248,R103,07:45,10:30,84,Unknown,Medium,Friday,,OnTime
+249,Passenger_249,R103,,18:30,30,stormy,,Friday,yes,1
+250,Passenger_250,R101,08:00,7pm,29,Unknown,High,Friday,No,OnTime
+251,Passenger_251,R999,8am,18:30,77,clear,,Friday,N,Delayed
+252,Passenger_252,R104,09:00,09:00,10,Unknown,,Thursday,N,OnTime
+253,Passenger_253,R102,08:00,18:00,22,Unknown,Very High,Tuesday,yes,1
+254,Passenger_254,R999,18:00,18:30,36,Unknown,Very High,monday,N,0
+255,Passenger_255,R101,17:30,09:00,82,Unknown,Very High,Monday,,Delayed
+256,Passenger_256,R104,18:00,18:00,46,Storm,,Friday,No,Delayed
+257,Passenger_257,R102,07:45,09:00,-4,,Very High,Saturday,N,1
+258,Passenger_258,R103,17:30,,54,Unknown,,Wednesday,no,
+259,Passenger_259,R101,08:00,18:30,0,Snow,Very High,Monday,,1
+260,Passenger_260,R102,,09:00,-6,stormy,Medium,,Yes,OnTime
+261,Passenger_261,R104,17:00,09:00,2,Rainy,Low,Friday,N,Delayed
+262,Passenger_262,R104,17:00,18:00,-6,Clear,Medium,Sunday,,1
+263,Passenger_263,R105,08:00,,49,Storm,High,Monday,,Delayed
+264,Passenger_264,R999,07:45,19:00,72,Snow,low,,Y,
+265,Passenger_265,R104,8am,08:45,-3,Unknown,Very High,,Yes,No
+266,Passenger_266,R102,17:30,7pm,2,Snow,low,Monday,no,No
+,,R999,6pm,18:00,-2,stormy,,Monday,N,No
+268,Passenger_268,,18:00,18:00,2,Snow,high,Wednesday,N,
+269,Passenger_269,R104,,19:00,12,Storm,,Sunday,N,Delayed
+270,Passenger_270,R105,8am,18:00,11,Storm,High,monday,yes,1
+271,Passenger_271,R101,17:00,10:30,33,Clear,Medium,,Y,No
+272,Passenger_272,R102,07:45,19:00,57,,Medium,Thursday,yes,1
+273,Passenger_273,R103,6pm,18:00,21,Clear,High,Sunday,no,0
+274,Passenger_274,R103,,18:00,54,Unknown,,Thursday,no,1
+275,Passenger_275,R101,,18:00,67,Clear,Very High,,Yes,No
+276,Passenger_276,R105,,18:00,76,,high,Sunday,Yes,OnTime
+277,Passenger_277,R104,,09:00,83,clear,low,Monday,no,1
+278,Passenger_278,R102,,18:00,54,Clear,,Monday,No,Delayed
+279,Passenger_279,R101,18:00,09:00,31,clear,,Sunday,,0
+280,Passenger_280,R105,8am,18:00,0,,High,,,0
+281,Passenger_281,R102,08:00,08:45,43,stormy,High,Sunday,,Yes
+282,Passenger_282,R101,8am,18:00,15,,Medium,Sunday,Yes,Yes
+283,Passenger_283,R999,,19:00,,rain,Very High,,Y,OnTime
+284,Passenger_284,R103,08:00,10:30,71,stormy,,monday,yes,
+285,Passenger_285,R105,,11:00,66,Snow,Medium,Saturday,Yes,Delayed
+286,Passenger_286,R105,6pm,08:45,3,clear,Medium,Wednesday,Yes,1
+287,Passenger_287,R105,09:00,11:00,35,Storm,Low,Sunday,N,0
+288,Passenger_288,R105,09:00,18:30,67,Fog,Low,Tuesday,yes,Delayed
+289,Passenger_289,R104,08:00,,7,stormy,High,Friday,N,
+290,Passenger_290,R102,07:45,09:00,-6,clear,,,Y,No
+291,,R103,18:00,19:00,-1,clear,Medium,Saturday,,
+292,Passenger_292,R101,18:00,10:30,52,Clear,Low,Tuesday,N,0
+293,Passenger_293,R999,17:00,10:30,27,,High,,Y,No
+294,Passenger_294,R103,8am,08:45,3,rain,Low,Sunday,N,0
+295,Passenger_295,R102,8am,10:30,22,Rainy,,Sunday,N,No
+296,Passenger_296,R103,07:45,09:00,14,clear,high,Thursday,Y,Yes
+297,Passenger_297,R999,17:30,,,Storm,low,Thursday,no,No
+298,Passenger_298,R999,08:00,19:00,35,Clear,High,,yes,OnTime
+299,Passenger_299,R999,07:45,10:30,-7,Rainy,Medium,Thursday,yes,Yes
+300,Passenger_300,R999,08:00,18:00,71,Rain,,Wednesday,Y,OnTime
+301,Passenger_301,R101,18:00,18:30,83,,high,Thursday,,
+302,Passenger_302,R103,09:00,,0,rain,Medium,Wednesday,N,1
+303,Passenger_303,R105,8am,08:45,63,stormy,Very High,Wednesday,Yes,0
+304,Passenger_304,R999,18:00,18:30,21,Rain,Medium,Sunday,no,Yes
+305,Passenger_305,R103,,18:30,36,Clear,high,Sunday,No,Yes
+,Passenger_306,R105,07:45,19:00,47,Rain,High,monday,,OnTime
+307,,R101,09:00,11:00,79,Fog,Very High,monday,No,No
+308,Passenger_308,R999,17:30,,-3,Unknown,,Monday,Y,1
+309,Passenger_309,R104,8am,7pm,64,stormy,low,Monday,N,No
+310,Passenger_310,R104,18:00,09:00,7,Fog,low,Saturday,Yes,No
+311,Passenger_311,R101,18:00,,71,,Low,Monday,N,
+312,Passenger_312,R105,8am,18:00,6,Clear,Very High,,Yes,Yes
+313,Passenger_313,R999,17:00,18:30,66,Fog,low,Tuesday,no,0
+314,Passenger_314,R101,17:00,08:45,3,Rain,high,Sunday,,Delayed
+315,Passenger_315,R999,6pm,,12,Storm,,,no,No
+316,Passenger_316,R102,17:00,,54,Rain,Medium,Sunday,no,
+317,Passenger_317,R105,6pm,11:00,76,,Very High,monday,Y,
+318,Passenger_318,R103,8am,19:00,55,Rain,low,Wednesday,,0
+319,Passenger_319,R999,07:45,19:00,34,rain,Medium,monday,yes,OnTime
+320,,R102,18:00,08:45,-9,Snow,Medium,Tuesday,Y,No
+321,Passenger_321,R102,17:00,10:30,80,Snow,high,Tuesday,N,No
+,Passenger_322,R104,09:00,10:30,,clear,Medium,Friday,,1
+323,Passenger_323,R105,08:00,11:00,21,clear,,Saturday,Y,Delayed
+324,Passenger_324,R101,09:00,09:00,-7,Snow,Medium,,N,1
+325,Passenger_325,R104,18:00,18:00,42,stormy,Low,Wednesday,N,Delayed
+326,Passenger_326,R999,,18:00,2,,Medium,monday,No,OnTime
+327,Passenger_327,R105,17:30,10:30,61,Storm,High,Monday,no,1
+328,Passenger_328,R101,,18:30,4,,high,Tuesday,Yes,1
+329,Passenger_329,R105,18:00,10:30,37,Clear,Very High,Tuesday,no,1
+330,Passenger_330,R102,17:30,,29,Clear,Very High,Friday,yes,1
+331,Passenger_331,R999,8am,10:30,61,Fog,High,Sunday,no,OnTime
+332,Passenger_332,R103,17:00,19:00,55,Clear,Very High,Tuesday,N,0
+333,Passenger_333,R104,09:00,08:45,79,,Medium,Thursday,no,0
+334,Passenger_334,R104,17:00,11:00,3,Storm,Medium,Saturday,No,No
+335,Passenger_335,R105,6pm,19:00,-10,Fog,low,Wednesday,no,Delayed
+336,Passenger_336,R101,,19:00,82,,Low,Tuesday,N,OnTime
+337,Passenger_337,R999,17:00,11:00,59,Storm,High,Saturday,yes,Yes
+338,Passenger_338,R104,09:00,,78,clear,High,Friday,No,
+339,Passenger_339,R999,17:00,10:30,62,Storm,Medium,,N,No
+340,Passenger_340,R999,09:00,18:30,76,Rainy,high,monday,yes,1
+341,Passenger_341,R999,07:45,7pm,75,rain,Low,Tuesday,Yes,
+342,Passenger_342,R104,6pm,18:00,0,Snow,Medium,Friday,,No
+343,Passenger_343,R999,09:00,18:30,,Fog,Very High,monday,yes,
+344,Passenger_344,R103,08:00,11:00,66,Fog,High,,,
+345,Passenger_345,R104,07:45,09:00,9,Snow,High,Thursday,N,0
+346,Passenger_346,R102,17:30,18:30,55,Rainy,Medium,monday,,OnTime
+347,Passenger_347,R102,07:45,18:30,45,Fog,High,Tuesday,Yes,Yes
+348,Passenger_348,R101,09:00,09:00,-6,Storm,High,monday,Y,No
+349,Passenger_349,R105,07:45,11:00,26,Fog,Very High,Sunday,No,Yes
+350,Passenger_350,R103,8am,11:00,21,Fog,Medium,Thursday,Y,Yes
+351,Passenger_351,R103,6pm,7pm,15,stormy,Medium,Thursday,,OnTime
+352,Passenger_352,R104,09:00,10:30,62,stormy,,Monday,,
+353,Passenger_353,R104,09:00,18:30,-7,Snow,high,Thursday,yes,Delayed
+354,Passenger_354,R102,09:00,19:00,1,stormy,Very High,Wednesday,Yes,Delayed
+355,Passenger_355,R103,17:30,11:00,54,Rain,high,Friday,N,Delayed
+356,Passenger_356,R101,,,31,Storm,high,Thursday,,0
+357,Passenger_357,R101,6pm,19:00,-10,Snow,Medium,Wednesday,no,Yes
+358,Passenger_358,R999,17:00,10:30,75,Snow,High,Thursday,Y,1
+359,Passenger_359,R101,17:00,19:00,22,Fog,Very High,Sunday,No,Yes
+360,Passenger_360,R105,,11:00,64,Rainy,High,Sunday,Yes,Yes
+361,Passenger_361,R102,08:00,18:00,37,Snow,,Tuesday,Y,1
+362,Passenger_362,R103,17:00,7pm,68,Rainy,low,Saturday,no,Delayed
+363,Passenger_363,R104,17:30,10:30,82,Clear,,Saturday,,No
+364,Passenger_364,R105,17:00,,40,rain,high,Tuesday,,1
+365,Passenger_365,R101,,18:00,34,Snow,,Saturday,No,Yes
+366,Passenger_366,R103,09:00,,-3,Rainy,Medium,monday,No,Delayed
+367,Passenger_367,R102,6pm,11:00,84,Snow,Low,Tuesday,no,OnTime
+368,Passenger_368,R104,,19:00,19,Rainy,low,monday,,No
+369,Passenger_369,R102,18:00,08:45,68,rain,High,Friday,Yes,No
+370,Passenger_370,R999,18:00,08:45,42,Rainy,,Thursday,Y,Delayed
+371,Passenger_371,R999,09:00,18:00,11,stormy,high,Friday,no,0
+372,Passenger_372,R101,08:00,19:00,-3,,Medium,,No,OnTime
+373,Passenger_373,R102,17:30,,67,Rain,High,Tuesday,N,No
+374,Passenger_374,R104,,18:30,-7,Rain,Low,Sunday,,
+375,Passenger_375,R104,,7pm,50,Clear,High,Thursday,yes,Delayed
+376,Passenger_376,R104,17:30,7pm,,stormy,Medium,Saturday,no,0
+,Passenger_377,R103,07:45,7pm,32,Storm,Low,Friday,no,
+378,Passenger_378,R105,17:00,18:30,22,Rainy,low,Sunday,Yes,No
+379,Passenger_379,R103,,18:30,34,Fog,,Saturday,yes,
+380,Passenger_380,R101,08:00,18:00,71,Snow,High,,,No
+381,Passenger_381,R103,,,15,Snow,Low,Saturday,no,0
+382,Passenger_382,,18:00,09:00,-8,stormy,high,Saturday,no,Delayed
+383,Passenger_383,,6pm,18:00,41,rain,Very High,Sunday,Y,
+384,Passenger_384,R101,,,41,Rain,High,Wednesday,Y,
+385,Passenger_385,R103,07:45,08:45,6,Rainy,low,monday,No,
+386,Passenger_386,R101,07:45,10:30,13,rain,Low,Tuesday,yes,0
+387,Passenger_387,R103,08:00,,31,Fog,Very High,Wednesday,Yes,No
+388,Passenger_388,R999,17:00,,51,,Very High,Sunday,,Yes
+389,Passenger_389,R103,09:00,18:00,28,Unknown,low,Saturday,yes,
+390,Passenger_390,R105,8am,08:45,17,Clear,Low,Wednesday,Y,0
+391,Passenger_391,R104,,09:00,77,Snow,high,Saturday,,
+392,Passenger_392,R102,18:00,,56,,low,Monday,no,0
+393,Passenger_393,R105,07:45,08:45,11,Clear,Very High,Saturday,yes,0
+394,Passenger_394,R999,09:00,,,Unknown,Medium,Thursday,No,OnTime
+395,Passenger_395,R105,6pm,18:30,13,clear,Medium,Wednesday,Yes,0
+396,Passenger_396,R999,18:00,18:00,58,rain,Very High,Tuesday,N,
+397,Passenger_397,R102,17:00,19:00,82,,low,Monday,no,Yes
+398,Passenger_398,R102,17:00,7pm,46,,Very High,Saturday,Y,OnTime
+399,,R102,07:45,18:00,26,Fog,high,Sunday,,
+400,Passenger_400,R105,17:30,09:00,40,Snow,Medium,Friday,Yes,1
+401,Passenger_401,R101,6pm,7pm,-4,rain,Medium,Thursday,yes,0
+402,Passenger_402,R105,6pm,,74,Fog,Very High,Thursday,No,No
+403,Passenger_403,R103,17:00,11:00,-1,Storm,High,Saturday,N,OnTime
+404,Passenger_404,R105,18:00,7pm,48,,Very High,,N,1
+405,Passenger_405,R999,17:30,18:30,-5,clear,High,Wednesday,Y,Yes
+406,Passenger_406,R104,08:00,,26,clear,Very High,Saturday,,OnTime
+407,Passenger_407,R104,09:00,10:30,6,,Low,Thursday,N,OnTime
+408,Passenger_408,R999,18:00,18:30,53,Clear,Low,Tuesday,No,Delayed
+409,Passenger_409,R103,08:00,09:00,37,clear,low,Thursday,Yes,Delayed
+410,Passenger_410,R105,8am,08:45,13,Storm,Very High,Monday,Y,0
+411,Passenger_411,R104,08:00,11:00,84,Storm,Low,Thursday,Yes,
+412,Passenger_412,R103,18:00,19:00,1,Rainy,,,,
+,Passenger_413,R105,,10:30,-5,,low,Saturday,N,
+414,Passenger_414,R999,08:00,11:00,15,stormy,High,Thursday,,OnTime
+415,Passenger_415,R102,07:45,09:00,63,stormy,Low,Sunday,N,Yes
+416,Passenger_416,R999,,19:00,-7,Storm,low,Friday,No,0
+417,Passenger_417,R101,18:00,,61,,,Tuesday,N,OnTime
+418,Passenger_418,R104,17:30,10:30,32,,High,,Y,No
+419,Passenger_419,R103,09:00,18:30,4,clear,low,Tuesday,,Yes
+420,Passenger_420,R999,07:45,09:00,51,Snow,,Saturday,yes,Delayed
+421,Passenger_421,R103,8am,08:45,-3,Snow,,,Y,OnTime
+422,Passenger_422,R101,6pm,,,rain,,Monday,Yes,
+423,Passenger_423,R102,17:00,08:45,27,Rain,high,Thursday,N,0
+424,Passenger_424,R104,17:00,18:30,-10,Rain,Very High,Thursday,Yes,Yes
+425,Passenger_425,R103,18:00,10:30,22,clear,high,Saturday,No,Yes
+426,Passenger_426,R103,,7pm,0,stormy,low,,yes,Delayed
+427,Passenger_427,R103,,18:00,3,stormy,high,Wednesday,N,OnTime
+428,Passenger_428,R105,17:00,11:00,32,Storm,,Thursday,,Yes
+429,Passenger_429,R104,09:00,18:00,82,Clear,Very High,Thursday,Yes,OnTime
+430,Passenger_430,R105,6pm,19:00,38,clear,low,,N,Delayed
+431,Passenger_431,R101,09:00,7pm,32,Rainy,,Wednesday,Y,OnTime
+432,Passenger_432,R103,,18:30,-8,,Very High,Friday,,1
+433,Passenger_433,R103,08:00,18:00,2,clear,Very High,Sunday,Y,1
+434,Passenger_434,R101,08:00,18:30,-4,Fog,high,Friday,N,1
+435,Passenger_435,R103,18:00,18:00,43,Storm,,Thursday,Y,Delayed
+436,Passenger_436,R101,07:45,08:45,23,clear,,Thursday,no,
+437,Passenger_437,R103,07:45,18:30,60,Clear,Low,Friday,yes,1
+438,Passenger_438,R101,6pm,11:00,37,Fog,low,Wednesday,No,OnTime
+439,Passenger_439,R999,8am,7pm,4,Clear,high,Thursday,,OnTime
+440,Passenger_440,R105,,19:00,69,,,Saturday,No,OnTime
+441,Passenger_441,R101,,19:00,26,Rain,Low,Thursday,Y,1
+442,Passenger_442,R105,08:00,7pm,,Unknown,,monday,No,Yes
+443,Passenger_443,R102,6pm,18:00,14,,High,monday,N,OnTime
+444,Passenger_444,R105,08:00,09:00,67,Rainy,,Saturday,Y,1
+445,Passenger_445,R105,17:00,09:00,60,Clear,Low,Monday,N,OnTime
+446,Passenger_446,R999,8am,7pm,30,Rain,Low,,N,
+447,Passenger_447,R102,,18:30,7,Unknown,,Monday,no,
+448,Passenger_448,R101,,18:00,35,Rainy,high,Wednesday,Y,
+449,Passenger_449,R102,8am,09:00,9,,Very High,Sunday,yes,0
+450,Passenger_450,R101,07:45,09:00,79,Fog,high,Thursday,,
+451,,R103,8am,11:00,45,Rainy,Low,Monday,Yes,No
+452,Passenger_452,R103,8am,7pm,64,Clear,High,Monday,yes,Yes
+453,Passenger_453,R101,17:00,,83,rain,high,Wednesday,no,
+454,Passenger_454,R103,18:00,09:00,20,stormy,Medium,monday,yes,OnTime
+455,Passenger_455,R105,17:00,,62,Snow,Low,,yes,Delayed
+456,Passenger_456,R105,18:00,10:30,76,Unknown,high,Monday,Y,Yes
+457,Passenger_457,R102,17:00,11:00,72,Snow,Medium,monday,Y,Delayed
+458,Passenger_458,R103,8am,08:45,15,Storm,High,Monday,no,Delayed
+459,Passenger_459,R101,08:00,10:30,39,clear,high,monday,N,No
+460,Passenger_460,R101,17:00,09:00,73,Rainy,low,,Yes,Delayed
+461,Passenger_461,R103,17:00,08:45,38,Unknown,low,Saturday,,No
+462,Passenger_462,R104,08:00,09:00,54,Unknown,Very High,Thursday,,0
+463,Passenger_463,R105,17:00,,26,Clear,Low,Tuesday,No,OnTime
+464,Passenger_464,R102,08:00,18:00,36,,low,Monday,,0
+465,Passenger_465,R104,,08:45,-5,Fog,Medium,,,Delayed
+466,Passenger_466,R999,8am,18:00,37,Storm,Very High,Saturday,yes,Yes
+467,Passenger_467,R999,8am,10:30,-10,Storm,High,Monday,N,
+468,Passenger_468,R101,17:30,,77,Fog,,Sunday,Yes,1
+469,Passenger_469,R105,8am,08:45,47,rain,,Tuesday,no,1
+470,Passenger_470,R105,18:00,7pm,47,rain,low,,,Yes
+471,Passenger_471,R104,08:00,19:00,49,stormy,High,monday,yes,No
+472,Passenger_472,R104,18:00,08:45,30,stormy,,Saturday,No,1
+473,Passenger_473,R101,,,-1,,,,,Yes
+474,Passenger_474,R104,09:00,7pm,-7,rain,,,N,OnTime
+475,Passenger_475,R999,18:00,09:00,48,Snow,low,Tuesday,Yes,OnTime
+,Passenger_476,R105,,,28,Storm,Low,,no,
+477,Passenger_477,R105,8am,09:00,-3,Snow,Low,,no,0
+478,Passenger_478,R103,07:45,11:00,-6,Snow,,Wednesday,no,OnTime
+479,Passenger_479,R999,8am,18:00,43,,High,Sunday,No,Yes
+480,Passenger_480,R102,8am,,31,,,Friday,Yes,No
+481,Passenger_481,R103,17:30,10:30,57,Snow,,Tuesday,Yes,0
+482,Passenger_482,R103,17:00,,40,rain,,,yes,0
+483,Passenger_483,R101,08:00,08:45,12,clear,Very High,Wednesday,yes,1
+484,Passenger_484,R103,08:00,,24,Snow,high,Tuesday,,No
+485,Passenger_485,R102,,10:30,-4,,High,Saturday,,No
+486,Passenger_486,R101,17:00,18:30,-9,Snow,,,,No
+487,Passenger_487,R101,08:00,10:30,68,Storm,High,,Yes,0
+488,Passenger_488,,08:00,,57,,,Tuesday,no,0
+489,Passenger_489,R105,8am,7pm,12,,Medium,Monday,no,Delayed
+490,Passenger_490,R104,07:45,19:00,65,Rain,Low,,N,0
+491,Passenger_491,R101,8am,11:00,14,Storm,Low,,N,OnTime
+492,Passenger_492,R105,6pm,,11,Snow,High,,N,0
+,Passenger_493,R105,09:00,,83,Snow,,monday,yes,
+494,Passenger_494,R105,07:45,08:45,13,,Low,Friday,Y,
+495,Passenger_495,R101,07:45,18:30,63,Snow,Medium,,Y,OnTime
+496,Passenger_496,R101,8am,19:00,55,clear,Very High,Thursday,No,No
+497,Passenger_497,R103,09:00,18:30,-3,Rain,high,Wednesday,No,
+498,Passenger_498,R999,8am,09:00,22,Storm,Very High,,Yes,
+499,Passenger_499,R104,07:45,7pm,41,Clear,Very High,monday,,Yes
+500,Passenger_500,R101,,19:00,29,Fog,Low,Friday,Yes,OnTime
+501,Passenger_501,R105,08:00,11:00,-8,stormy,,Sunday,yes,Delayed
+502,Passenger_502,R104,6pm,19:00,4,rain,low,Sunday,Y,No
+503,Passenger_503,R103,08:00,,-2,rain,,Monday,No,1
+504,Passenger_504,R999,08:00,7pm,46,Rainy,Medium,monday,Yes,No
+505,Passenger_505,R105,,09:00,-1,Storm,Low,Friday,N,No
+506,Passenger_506,R102,17:00,09:00,73,stormy,High,Saturday,Yes,
+507,Passenger_507,R999,18:00,18:00,54,Fog,,Saturday,yes,
+508,Passenger_508,R102,09:00,18:30,73,clear,High,Monday,no,Yes
+509,Passenger_509,R105,09:00,18:30,8,Rain,low,Friday,Y,1
+510,Passenger_510,R102,17:00,10:30,5,Unknown,Medium,Thursday,no,
+511,Passenger_511,R102,07:45,19:00,64,Unknown,Medium,Thursday,Yes,
+512,Passenger_512,R103,09:00,19:00,0,Storm,Very High,Wednesday,Yes,No
+513,Passenger_513,R999,17:00,10:30,58,Fog,High,Tuesday,no,1
+514,Passenger_514,R104,6pm,10:30,79,,low,Monday,Yes,Delayed
+515,Passenger_515,R101,17:00,18:30,60,Snow,high,Monday,No,1
+516,Passenger_516,R999,07:45,18:30,-2,Rain,Medium,,,0
+517,Passenger_517,R102,09:00,10:30,-3,Unknown,high,Wednesday,yes,OnTime
+,Passenger_518,R105,8am,18:00,4,Fog,Medium,Tuesday,yes,0
+519,Passenger_519,R999,,18:30,79,Rainy,High,,yes,OnTime
+520,Passenger_520,R101,08:00,08:45,26,Fog,low,Saturday,Yes,0
+,Passenger_521,R103,07:45,,-6,stormy,High,,Yes,Yes
+522,Passenger_522,R103,8am,18:30,66,Storm,High,Monday,No,No
+523,Passenger_523,R999,6pm,,51,Storm,high,Thursday,yes,Yes
+524,Passenger_524,R104,8am,09:00,9,clear,Medium,Thursday,,No
+525,Passenger_525,R102,09:00,,75,Rainy,Medium,Sunday,Y,
+526,Passenger_526,R101,18:00,10:30,34,Unknown,Low,Friday,no,No
+527,Passenger_527,R101,08:00,18:00,75,Clear,Very High,Sunday,no,
+528,Passenger_528,R105,17:00,10:30,,,high,,yes,1
+529,Passenger_529,R101,,09:00,10,Clear,,Saturday,no,
+530,Passenger_530,R103,08:00,08:45,59,,Medium,Saturday,yes,Delayed
+531,Passenger_531,R102,07:45,18:00,34,Snow,Very High,Wednesday,,Yes
+532,Passenger_532,R102,6pm,18:30,,Rain,low,Wednesday,yes,
+533,Passenger_533,R103,08:00,18:30,-5,Unknown,Very High,Monday,N,OnTime
+534,Passenger_534,R103,07:45,18:00,-5,clear,High,Saturday,Y,
+535,Passenger_535,R101,6pm,7pm,37,Rain,Medium,Thursday,yes,0
+536,Passenger_536,R999,08:00,7pm,84,Clear,,Tuesday,no,
+537,,R105,08:00,08:45,-10,Rainy,Low,Monday,no,OnTime
+538,Passenger_538,R102,17:30,7pm,0,Rain,,Wednesday,no,1
+539,Passenger_539,R103,17:30,18:30,76,Rainy,Low,Friday,,OnTime
+540,Passenger_540,,8am,,-6,rain,Medium,Wednesday,Yes,Delayed
+541,Passenger_541,R105,09:00,,20,clear,Medium,monday,Y,OnTime
+542,Passenger_542,R105,17:30,18:30,36,Clear,High,Monday,,
+543,,R105,,19:00,48,,Very High,Wednesday,yes,OnTime
+544,Passenger_544,R104,07:45,11:00,-3,Fog,high,Sunday,N,1
+545,Passenger_545,R102,17:30,10:30,,,High,Thursday,,0
+546,Passenger_546,R999,8am,7pm,39,rain,Very High,Saturday,Y,No
+,Passenger_547,R102,,11:00,22,Rainy,Low,Sunday,No,1
+548,Passenger_548,,17:30,08:45,75,Clear,,,Y,
+549,Passenger_549,R102,,,7,,Low,Wednesday,yes,Delayed
+550,Passenger_550,R101,,7pm,22,,Very High,Friday,,Yes
+551,Passenger_551,R103,8am,,56,Storm,,Friday,Yes,0
+552,Passenger_552,R105,17:00,09:00,44,Unknown,Very High,Monday,No,0
+553,Passenger_553,R103,09:00,18:00,1,Snow,High,Monday,N,Delayed
+554,Passenger_554,R104,6pm,09:00,45,stormy,Medium,monday,yes,Delayed
+555,Passenger_555,R102,6pm,,69,Storm,Low,Thursday,Yes,
+556,Passenger_556,R105,18:00,11:00,39,Clear,,Wednesday,N,Delayed
+557,Passenger_557,R101,17:30,18:00,75,Snow,Medium,Sunday,Y,OnTime
+558,Passenger_558,R104,07:45,11:00,7,Snow,low,Sunday,,
+559,Passenger_559,R999,07:45,10:30,6,Storm,Low,monday,Y,Delayed
+560,Passenger_560,R104,07:45,,27,stormy,low,Thursday,,0
+561,Passenger_561,R104,,19:00,10,Rain,Very High,Sunday,yes,1
+562,Passenger_562,R105,17:30,10:30,53,,Medium,Friday,N,Yes
+563,Passenger_563,R102,07:45,,64,Unknown,high,Saturday,no,0
+564,Passenger_564,R999,,7pm,38,Rainy,,Monday,yes,1
+565,Passenger_565,R999,18:00,18:30,64,Fog,Very High,Thursday,,1
+,Passenger_566,R102,17:00,,60,Clear,Very High,Sunday,Yes,Delayed
+567,Passenger_567,R103,17:00,,-9,,Low,monday,,Yes
+568,Passenger_568,R105,18:00,18:00,39,clear,Low,Friday,Yes,1
+569,Passenger_569,R102,,18:00,73,Fog,low,monday,N,Delayed
+570,Passenger_570,R999,17:00,08:45,78,Rainy,,Wednesday,no,Delayed
+571,Passenger_571,R102,6pm,18:30,76,Clear,low,Thursday,yes,Delayed
+572,Passenger_572,R101,17:00,18:30,,rain,High,Thursday,,
+573,Passenger_573,R104,07:45,11:00,42,Rain,,Monday,yes,
+574,Passenger_574,R101,6pm,7pm,,stormy,High,Sunday,Y,
+575,Passenger_575,R104,08:00,,28,,Medium,Thursday,,
+576,Passenger_576,R103,09:00,08:45,5,,Very High,monday,yes,No
+577,Passenger_577,R103,08:00,18:00,73,Fog,Low,Friday,yes,Yes
+578,Passenger_578,R103,17:30,18:30,-7,,Medium,monday,Yes,Delayed
+579,Passenger_579,R104,07:45,19:00,2,Rain,High,Saturday,no,
+580,Passenger_580,R999,6pm,,66,Rainy,low,monday,Yes,Delayed
+581,Passenger_581,R102,17:00,18:30,-6,Storm,high,Monday,,0
+582,Passenger_582,R105,,19:00,38,rain,Medium,Wednesday,No,1
+583,Passenger_583,R102,09:00,19:00,33,Clear,Low,Monday,yes,
+,Passenger_584,R105,09:00,18:00,74,Rain,high,,N,
+585,Passenger_585,R102,08:00,11:00,7,Rainy,Medium,Thursday,No,1
+586,Passenger_586,R999,17:30,10:30,61,Storm,,,Yes,No
+587,Passenger_587,R104,8am,09:00,79,Rainy,Medium,Tuesday,N,OnTime
+588,Passenger_588,R999,,7pm,71,Rainy,Very High,Monday,No,1
+589,Passenger_589,R103,07:45,7pm,33,stormy,low,Saturday,Yes,
+590,Passenger_590,R104,08:00,18:00,7,Clear,low,Sunday,,OnTime
+591,Passenger_591,R999,09:00,18:00,72,Rain,Low,,,1
+592,Passenger_592,R999,09:00,19:00,32,Rain,Medium,monday,,Delayed
+593,Passenger_593,R101,08:00,,16,Storm,Very High,Friday,no,1
+594,Passenger_594,R101,08:00,19:00,,Rain,Very High,Saturday,yes,Delayed
+595,Passenger_595,R103,8am,,12,Unknown,Low,Sunday,,No
+596,Passenger_596,R105,,18:30,2,Fog,low,Friday,No,1
+597,Passenger_597,R101,09:00,7pm,41,Clear,,,,Yes
+598,Passenger_598,R105,6pm,18:30,58,stormy,low,,Yes,Delayed
+599,Passenger_599,R999,6pm,18:00,71,Storm,low,Monday,No,1
+600,Passenger_600,R105,,11:00,39,clear,Low,Sunday,N,No
+462,Passenger_462,R104,08:00,09:00,54,Unknown,Very High,Thursday,,0
+125,Passenger_125,,8am,,19,,Medium,Tuesday,Yes,1
+439,Passenger_439,R999,8am,7pm,4,Clear,high,Thursday,,OnTime
+88,Passenger_88,R105,6pm,18:30,53,,Very High,,Y,OnTime
+422,Passenger_422,R101,6pm,,,rain,,Monday,Yes,
+212,Passenger_212,,07:45,19:00,19,rain,low,Friday,Y,OnTime
+345,Passenger_345,R104,07:45,09:00,9,Snow,High,Thursday,N,0
+130,Passenger_130,R105,,7pm,38,Clear,High,,no,Yes
+102,Passenger_102,,09:00,11:00,57,stormy,Low,Wednesday,Y,OnTime
+70,Passenger_70,R999,,19:00,20,,low,Monday,yes,Delayed
+149,Passenger_149,R101,08:00,08:45,36,rain,,Friday,no,
+459,Passenger_459,R101,08:00,10:30,39,clear,high,monday,N,No
+292,Passenger_292,R101,18:00,10:30,52,Clear,Low,Tuesday,N,0
+73,Passenger_73,R104,,,83,Storm,Medium,,,OnTime
+29,Passenger_29,R103,8am,,7,,Medium,Saturday,N,OnTime
+551,Passenger_551,R103,8am,,56,Storm,,Friday,Yes,0
+403,Passenger_403,R103,17:00,11:00,-1,Storm,High,Saturday,N,OnTime
+41,Passenger_41,R101,09:00,19:00,71,Storm,Medium,Tuesday,Yes,Yes
+319,Passenger_319,R999,07:45,19:00,34,rain,Medium,monday,yes,OnTime
+77,Passenger_77,R104,09:00,10:30,72,Clear,,Thursday,N,Yes
+481,Passenger_481,R103,17:30,10:30,57,Snow,,Tuesday,Yes,0
+43,Passenger_43,R105,6pm,11:00,2,Fog,Very High,Sunday,no,
+272,Passenger_272,R102,07:45,19:00,57,,Medium,Thursday,yes,1
+140,Passenger_140,,17:00,09:00,0,rain,low,Wednesday,Yes,
+58,Passenger_58,R104,6pm,18:00,-6,stormy,low,Monday,yes,Delayed
+281,Passenger_281,R102,08:00,08:45,43,stormy,High,Sunday,,Yes
+425,Passenger_425,R103,18:00,10:30,22,clear,high,Saturday,No,Yes
+240,Passenger_240,R104,08:00,18:30,11,,Medium,Sunday,no,OnTime
+202,Passenger_202,R999,,11:00,17,Fog,Medium,Thursday,no,1
+50,Passenger_50,R999,17:00,09:00,-7,,,,no,Yes
